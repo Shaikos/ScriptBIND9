@@ -103,9 +103,11 @@ These Bash scripts automate the **installation** and **configuration** of a **BI
 | **Debian**  | 10          | ⚠️ Not tested       |
 | **Debian**  | 11          | ✅ Compatible       |
 | **Debian**  | 12          | ✅ Compatible       |
+| **Debian**  | 13          | ✅ Compatible       |
 | **Ubuntu**  | 22.04       | ⚠️ Not tested       |
 | **Ubuntu**  | 24.04       | ✅ Compatible       |
 | **Ubuntu**  | 25.04       | ✅ Compatible       |
+| **Ubuntu**  | 26.04       | ✅ Compatible       |
 
 ---
 
